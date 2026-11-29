@@ -6,6 +6,11 @@ Welcome to the homework repository for the **Chaos Ray Tracing course**, created
 
 This repository contains assignments and the **personal projects for part 1 & 2** for the Chaos Ray Tracing course. The goal of the 1st project was to develop a ray tracing application capable of producing camera animations with ease, using a simple and intuitive UI. The goal of the 2nd one is to implement real time ray tracing by utilizing DirectX 12.
 
+## 📜 Certificates
+
+- **Chaos Camp 2025, Part 1 (*cum laude*, 54h):** [Chaos_Camp_2025_Part1_cum_laude.pdf](certificates/Chaos_Camp_2025_Part1_cum_laude.pdf)
+- **Chaos Camp 2025, Part 2 (60h):** [Chaos_Camp_2025_Part2.pdf](certificates/Chaos_Camp_2025_Part2.pdf)
+
 ## 🎬 1st Project – Ray Tracing Animation Application
 
 The 1st project is a ray tracing application with the following highlights:
